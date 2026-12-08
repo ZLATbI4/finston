@@ -12,4 +12,4 @@ Finston calculates reports from your ledger and the rates available to the app. 
 
 ## Privacy
 
-The Privacy Policy explains how Finston handles ledger records, receipts, iCloud sync, and exchange-rate requests. For questions about these terms, contact [zlatoff.e@gmail.com](mailto:zlatoff.e@gmail.com). [Privacy Policy](PRIVACY_POLICY.md)
+The Privacy Policy explains how Finston handles ledger records, receipts, iCloud sync, and exchange-rate requests. For questions about these terms, contact [support.finston@gmail.com](mailto:support.finston@gmail.com). [Privacy Policy](PRIVACY_POLICY.md)

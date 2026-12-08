@@ -2,7 +2,7 @@
 
 **Last updated:** December 6, 2026
 
-Finston is an iPhone app for tracking income and expenses and converting currencies. It is published by Eugene Zlatov. You can use Finston without creating an app account. For questions about this policy, contact [zlatoff.e@gmail.com](mailto:zlatoff.e@gmail.com).
+Finston is an iPhone app for tracking income and expenses and converting currencies. It is published by Eugene Zlatov. You can use Finston without creating an app account. For questions about this policy, contact [support.finston@gmail.com](mailto:support.finston@gmail.com).
 
 ## Tracking and usage analytics
 
