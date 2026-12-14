@@ -1,0 +1,14 @@
+"widget.name" = "Cheltuieli zilnice";
+"widget.description" = "Vezi cât ai cheltuit astăzi și atinge pentru a adăuga o cheltuială.";
+"widget.today" = "Cheltuit astăzi";
+"widget.demo" = "Cheltuieli demonstrative";
+"widget.partial" = "Total parțial";
+"widget.rates.unavailable" = "Cursuri indisponibile";
+"widget.open" = "Deschide Finston";
+"widget.add.hint" = "Deschide formularul pentru o cheltuială nouă.";
+
+"widget.income.name" = "Venituri";
+"widget.income.description" = "Vezi veniturile de azi și adaugă o înregistrare.";
+"widget.income.today" = "Venituri azi";
+"widget.income.demo" = "Venituri demo";
+"widget.income.add.hint" = "Deschide formularul de venit nou.";

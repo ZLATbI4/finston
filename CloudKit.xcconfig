@@ -1,0 +1,8 @@
+EXPENSES_BUNDLE_ID = dev.expenses.tracker
+EXPENSES_APP_GROUP = group.$(EXPENSES_BUNDLE_ID)
+CODE_SIGN_ENTITLEMENTS = AppGroup.entitlements
+// The empty expansion keeps the URL slashes from starting a comment.
+FINSTON_SOURCE_CODE_URL = https:/$()/github.com/ZLATbI4/finston
+FINSTON_PRIVACY_POLICY_URL = $(FINSTON_SOURCE_CODE_URL)/blob/main/PRIVACY_POLICY.md
+FINSTON_TERMS_OF_USE_URL = $(FINSTON_SOURCE_CODE_URL)/blob/main/TERMS_OF_USE.md
+#include? "LocalCloudKit.xcconfig"

@@ -1,0 +1,14 @@
+"widget.name" = "Gastos diarios";
+"widget.description" = "Consulta lo que gastaste hoy y toca para agregar un gasto.";
+"widget.today" = "Gastado hoy";
+"widget.demo" = "Gastos de ejemplo";
+"widget.partial" = "Total parcial";
+"widget.rates.unavailable" = "Tipos de cambio no disponibles";
+"widget.open" = "Abrir Finston";
+"widget.add.hint" = "Abre el formulario para agregar un gasto.";
+
+"widget.income.name" = "Ingresos";
+"widget.income.description" = "Consulta los ingresos de hoy y agrega uno nuevo.";
+"widget.income.today" = "Ingresos de hoy";
+"widget.income.demo" = "Ingresos de ejemplo";
+"widget.income.add.hint" = "Abre el formulario para agregar un ingreso.";

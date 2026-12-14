@@ -1,0 +1,14 @@
+"widget.name" = "Дневни разходи";
+"widget.description" = "Вижте колко сте похарчили днес и докоснете, за да добавите разход.";
+"widget.today" = "Похарчено днес";
+"widget.demo" = "Демо разходи";
+"widget.partial" = "Частична сума";
+"widget.rates.unavailable" = "Няма налични курсове";
+"widget.open" = "Отвори Finston";
+"widget.add.hint" = "Отваря формуляра за нов разход.";
+
+"widget.income.name" = "Приходи";
+"widget.income.description" = "Вижте днешните приходи и добавете нов запис.";
+"widget.income.today" = "Приходи днес";
+"widget.income.demo" = "Демо приходи";
+"widget.income.add.hint" = "Отваря формуляра за нов приход.";

@@ -1,0 +1,14 @@
+"widget.name" = "Pengeluaran harian";
+"widget.description" = "Lihat pengeluaran hari ini dan ketuk untuk menambah pengeluaran.";
+"widget.today" = "Pengeluaran hari ini";
+"widget.demo" = "Pengeluaran demo";
+"widget.partial" = "Total sebagian";
+"widget.rates.unavailable" = "Kurs tidak tersedia";
+"widget.open" = "Buka Finston";
+"widget.add.hint" = "Membuka formulir pengeluaran baru.";
+
+"widget.income.name" = "Pemasukan";
+"widget.income.description" = "Lihat pemasukan hari ini dan tambah catatan baru.";
+"widget.income.today" = "Pemasukan Hari Ini";
+"widget.income.demo" = "Pemasukan Demo";
+"widget.income.add.hint" = "Membuka formulir pemasukan baru.";

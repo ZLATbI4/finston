@@ -1,0 +1,14 @@
+"widget.name" = "Щоденні витрати";
+"widget.description" = "Переглядайте витрати за сьогодні й торкайтеся, щоб додати витрату.";
+"widget.today" = "Витрачено сьогодні";
+"widget.demo" = "Демовитрати";
+"widget.partial" = "Часткова сума";
+"widget.rates.unavailable" = "Курси недоступні";
+"widget.open" = "Відкрити Finston";
+"widget.add.hint" = "Відкриває форму нової витрати.";
+
+"widget.income.name" = "Доходи";
+"widget.income.description" = "Переглядайте доходи за сьогодні та додавайте нові.";
+"widget.income.today" = "Доходи сьогодні";
+"widget.income.demo" = "Демодоходи";
+"widget.income.add.hint" = "Відкриває форму нового доходу.";

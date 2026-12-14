@@ -10,6 +10,8 @@ Finston is free to download and use. All features are available without subscrip
 
 Finston calculates reports from your ledger and the rates available to the app. Exchange-rate quotes may be delayed, unavailable, or different from the rate your bank or payment provider applies. Reports and conversions are for informational use. Check important amounts against your original records and the rate offered by your payment provider.
 
-## Privacy
+## Source code and privacy
+
+The source code in this repository is available under the MIT License. [Source code license](LICENSE)
 
 The Privacy Policy explains how Finston handles ledger records, receipts, iCloud sync, and exchange-rate requests. For questions about these terms, contact [support.finston@gmail.com](mailto:support.finston@gmail.com). [Privacy Policy](PRIVACY_POLICY.md)

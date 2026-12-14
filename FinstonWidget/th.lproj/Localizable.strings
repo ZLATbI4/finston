@@ -1,0 +1,14 @@
+"widget.name" = "ค่าใช้จ่ายรายวัน";
+"widget.description" = "ดูยอดใช้จ่ายวันนี้และแตะเพื่อเพิ่มค่าใช้จ่าย";
+"widget.today" = "ใช้จ่ายวันนี้";
+"widget.demo" = "ค่าใช้จ่ายตัวอย่าง";
+"widget.partial" = "ยอดรวมบางส่วน";
+"widget.rates.unavailable" = "ไม่มีอัตราแลกเปลี่ยน";
+"widget.open" = "เปิด Finston";
+"widget.add.hint" = "เปิดแบบฟอร์มเพิ่มค่าใช้จ่าย";
+
+"widget.income.name" = "รายรับ";
+"widget.income.description" = "ดูรายรับวันนี้และเพิ่มรายการใหม่";
+"widget.income.today" = "รายรับวันนี้";
+"widget.income.demo" = "รายรับตัวอย่าง";
+"widget.income.add.hint" = "เปิดแบบฟอร์มเพิ่มรายรับ";

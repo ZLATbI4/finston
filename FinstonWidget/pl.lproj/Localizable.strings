@@ -1,0 +1,14 @@
+"widget.name" = "Codzienne wydatki";
+"widget.description" = "Sprawdź dzisiejsze wydatki i stuknij, aby dodać wydatek.";
+"widget.today" = "Wydatki dzisiaj";
+"widget.demo" = "Przykładowe wydatki";
+"widget.partial" = "Suma częściowa";
+"widget.rates.unavailable" = "Brak kursów walut";
+"widget.open" = "Otwórz Finston";
+"widget.add.hint" = "Otwiera formularz nowego wydatku.";
+
+"widget.income.name" = "Przychody";
+"widget.income.description" = "Sprawdź dzisiejsze przychody i dodaj nowy wpis.";
+"widget.income.today" = "Przychody dzisiaj";
+"widget.income.demo" = "Przykładowe przychody";
+"widget.income.add.hint" = "Otwiera formularz nowego przychodu.";

@@ -1,0 +1,14 @@
+"widget.name" = "Расходы за день";
+"widget.description" = "Показывает расходы за сегодня. Нажмите, чтобы добавить трату.";
+"widget.today" = "Потрачено сегодня";
+"widget.demo" = "Деморасходы";
+"widget.partial" = "Частичная сумма";
+"widget.rates.unavailable" = "Нет курса";
+"widget.open" = "Открыть Finston";
+"widget.add.hint" = "Открывает форму нового расхода.";
+
+"widget.income.name" = "Доходы";
+"widget.income.description" = "Показывает доходы за сегодня и открывает форму добавления.";
+"widget.income.today" = "Доходы сегодня";
+"widget.income.demo" = "Демодоходы";
+"widget.income.add.hint" = "Открывает форму нового дохода.";

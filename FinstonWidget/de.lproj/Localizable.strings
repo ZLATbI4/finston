@@ -1,0 +1,14 @@
+"widget.name" = "Tagesausgaben";
+"widget.description" = "Sieh, wie viel du heute ausgegeben hast, und tippe, um eine Ausgabe hinzuzufügen.";
+"widget.today" = "Heute ausgegeben";
+"widget.demo" = "Demoausgaben";
+"widget.partial" = "Teilsumme";
+"widget.rates.unavailable" = "Keine Kurse verfügbar";
+"widget.open" = "Finston öffnen";
+"widget.add.hint" = "Öffnet das Formular für eine neue Ausgabe.";
+
+"widget.income.name" = "Einnahmen";
+"widget.income.description" = "Zeigt die heutigen Einnahmen und öffnet eine neue Buchung.";
+"widget.income.today" = "Einnahmen heute";
+"widget.income.demo" = "Demo-Einnahmen";
+"widget.income.add.hint" = "Öffnet das Formular für eine neue Einnahme.";

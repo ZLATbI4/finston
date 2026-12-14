@@ -1,0 +1,14 @@
+"widget.name" = "Günlük giderler";
+"widget.description" = "Bugünkü harcamalarını gör ve gider eklemek için dokun.";
+"widget.today" = "Bugünkü harcama";
+"widget.demo" = "Örnek harcamalar";
+"widget.partial" = "Kısmi toplam";
+"widget.rates.unavailable" = "Döviz kurları yok";
+"widget.open" = "Finston’yi aç";
+"widget.add.hint" = "Yeni gider formunu açar.";
+
+"widget.income.name" = "Gelirler";
+"widget.income.description" = "Bugünkü gelirini gör ve yeni gelir ekle.";
+"widget.income.today" = "Bugünkü gelir";
+"widget.income.demo" = "Örnek gelirler";
+"widget.income.add.hint" = "Yeni gelir formunu açar.";

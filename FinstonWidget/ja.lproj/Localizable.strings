@@ -1,0 +1,14 @@
+"widget.name" = "毎日の支出";
+"widget.description" = "今日の支出を確認し、タップして支出を追加できます。";
+"widget.today" = "今日の支出";
+"widget.demo" = "デモの支出";
+"widget.partial" = "一部の合計";
+"widget.rates.unavailable" = "レートを取得できません";
+"widget.open" = "Finstonを開く";
+"widget.add.hint" = "支出の追加フォームを開きます。";
+
+"widget.income.name" = "収入";
+"widget.income.description" = "今日の収入を表示し、新しい取引を追加できます。";
+"widget.income.today" = "今日の収入";
+"widget.income.demo" = "デモ収入";
+"widget.income.add.hint" = "収入の追加画面を開きます。";

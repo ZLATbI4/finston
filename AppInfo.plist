@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>ExpensesAppGroup</key>
+    <string>$(EXPENSES_APP_GROUP)</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>$(PRODUCT_BUNDLE_IDENTIFIER).QuickEntry</string>
+            <key>CFBundleURLSchemes</key>
+            <array><string>expenses-tracker</string></array>
+        </dict>
+    </array>
+    <key>ExpensesCloudContainer</key>
+    <string>$(EXPENSES_CLOUD_CONTAINER)</string>
+    <key>FinstonTermsOfUseURL</key>
+    <string>$(FINSTON_TERMS_OF_USE_URL)</string>
+    <key>FinstonPrivacyPolicyURL</key>
+    <string>$(FINSTON_PRIVACY_POLICY_URL)</string>
+    <key>FinstonSourceCodeURL</key>
+    <string>$(FINSTON_SOURCE_CODE_URL)</string>
+</dict>
+</plist>

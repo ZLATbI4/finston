@@ -1,0 +1,14 @@
+"widget.name" = "Daily expenses";
+"widget.description" = "See today's spending and tap to add an expense.";
+"widget.today" = "Spent today";
+"widget.demo" = "Demo spending";
+"widget.partial" = "Partial total";
+"widget.rates.unavailable" = "Rates unavailable";
+"widget.open" = "Open Finston";
+"widget.add.hint" = "Opens the new expense form.";
+
+"widget.income.name" = "Income";
+"widget.income.description" = "See today's income and add a new entry.";
+"widget.income.today" = "Income Today";
+"widget.income.demo" = "Demo Income";
+"widget.income.add.hint" = "Opens the new income form.";

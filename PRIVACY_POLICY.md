@@ -1,6 +1,6 @@
 # Finston Privacy Policy
 
-**Last updated:** December 6, 2026
+**Last updated:** December 13, 2026
 
 Finston is an iPhone app for tracking income and expenses and converting currencies. It is published by Eugene Zlatov. You can use Finston without creating an app account. For questions about this policy, contact [support.finston@gmail.com](mailto:support.finston@gmail.com).
 
@@ -22,8 +22,8 @@ Finston requests rates from Frankfurter and the European Central Bank. If an Ope
 
 ## Sharing, retention, and deletion
 
-If you share a CSV or PDF report, iOS sends it to the destination you choose. Manage or delete exported copies at their destinations.
+You can share a filtered report or your entire transaction history as an Excel, CSV, or PDF file. iOS sends the file to the destination you choose. An Excel export includes original amounts, currencies, dates, categories, payment methods, accounts, notes, and transaction identifiers. Manage or delete exported copies at their destinations.
 
-You can delete transactions and remove receipt photos directly in Finston. If you use iCloud sync, Finston can keep deletion markers so removed items stay removed across devices. You can manage your cloud copies in your iCloud storage settings. After deleting the app, manage any remaining iCloud copies or exported reports separately.
+You can delete individual transactions and receipt photos directly in Finston. **Clear transaction history** in Settings removes all income, expenses, and attached receipts while keeping categories, payment methods, and settings. If you use iCloud sync, Finston syncs deletions and can keep deletion markers so removed items stay removed across devices. You can manage your cloud copies in your iCloud storage settings. After deleting the app, manage any remaining iCloud copies or exported reports separately.
 
 If you email the publisher, the publisher receives the address and information you choose to send and uses them to respond. Please avoid sending transaction details or receipt photos in support messages.
